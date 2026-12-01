@@ -13,3 +13,17 @@ I need us to generate our application's styles or global style based on @referen
 ```text
 Necesito que generemos los styles de nuestra aplicación o el estilo global de nuestra aplicación basado en @references/templates/styles.css, Y colócalo como tema global en mi aplicación de Next, También necesito que copie las fuentes y las referencias que están en sus estilos porque mi aplicación va a lucir exactamente igual como están en esos archivos de estilos
 ```
+
+## 2. MVP Spec (Visual Screens Only)
+
+### English
+
+```text
+/spec Let's create an MVP of our Arcade Bot application. We need to implement all the screens located inside @references/templates/. It's only the visual part. No games need to be implemented.
+```
+
+### Spanish
+
+```text
+/spec Vamos a crear un MVP de nuestra aplicación de Arcade Bot. Hay que implementar todas las pantallas que se encuentran dentro de @references/templates/ Solamente es la parte visual. No hay que implementar ningún juego
+```

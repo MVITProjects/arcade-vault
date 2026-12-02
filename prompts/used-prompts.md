@@ -27,3 +27,17 @@ Necesito que generemos los styles de nuestra aplicación o el estilo global de n
 ```text
 /spec Vamos a crear un MVP de nuestra aplicación de Arcade Bot. Hay que implementar todas las pantallas que se encuentran dentro de @references/templates/ Solamente es la parte visual. No hay que implementar ningún juego
 ```
+
+## 3. Homepage Visual Verification with Playwright MCP
+
+### English
+
+```text
+Use the Playwright MCP to verify the homepage so that it looks exactly the same as we have it in the references @references/templates/app.jsx
+```
+
+### Spanish
+
+```text
+Usa el MCP de Playwright para verificar el homepage para que luzca exactamente igual a como lo tenemos en las referencias @references/templates/app.jsx
+```
